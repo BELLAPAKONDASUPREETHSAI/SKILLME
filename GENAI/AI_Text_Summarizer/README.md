@@ -35,8 +35,8 @@ This application uses Google's Gemini API to read text files and generate concis
 ### 1. Clone the repository
 
 ```bash
-git clone <your-github-repository-url>
-cd AI_Text_Summarizer
+git clone https://github.com/BELLAPAKONDASUPREETHSAI/SKILLME.git
+cd SKILLME/GENAI/AI_Text_Summarizer
 ```
 
 ### 2. Create a virtual environment
