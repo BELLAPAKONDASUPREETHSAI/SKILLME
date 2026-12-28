@@ -1,1 +1,0 @@
-Cloud computing provides internet-based access to computing resources such as servers, storage, databases, and software. It helps organizations reduce infrastructure costs, improve scalability, and access services from anywhere. Popular cloud platforms include AWS, Microsoft Azure, and Google Cloud.
